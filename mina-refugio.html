@@ -36,6 +36,12 @@ h2{font-size:clamp(36px,4.6vw,56px);color:var(--verde)}
 .enlace{font-weight:600;font-size:14px;color:var(--verde);text-decoration:none}.enlace:hover{color:#8A6A1F}
 header{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(15,51,36,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
+.fiestas{overflow:hidden;background:linear-gradient(90deg,#8C1D1D,#A8262A,#8C1D1D);color:#F6E7C1;border-top:1px solid rgba(227,203,143,.45)}
+.fiestas .pista{display:flex;width:max-content;animation:desliza 38s linear infinite}
+.fiestas span{white-space:nowrap;padding:7px 28px;font:600 13px var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.fiestas span b{color:#fff;font-weight:600}
+@keyframes desliza{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.fiestas .pista{animation:none}}
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
 .marca img{height:44px;width:auto;background:#fff;border-radius:8px;padding:3px}
 .marca span{font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:.06em;line-height:1.1}
@@ -228,6 +234,7 @@ tr.destacado td{background:#FBF5E6}
       <a class="btn btn-oro" href="index.html#contacto">Solicitar información</a>
     </nav>
   </div>
+  <div class="fiestas" aria-label="Zona Plateada te desea felices fiestas"><div class="pista" aria-hidden="true"><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span><span>✦ <b>Zona Plateada</b> te desea felices fiestas</span></div></div>
 </header>
 <section class="p-hero" style="background-image:url(assets/galeria/el-refugio-portico.jpg)">
   <div class="cont">
